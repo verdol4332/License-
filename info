@@ -1,0 +1,37 @@
+
+---
+
+## 📗 **2. README для бібліотеки або API (Python/Node)**
+
+```markdown
+# 🔧 DataTools.js
+
+DataTools.js — бібліотека JavaScript для обробки, фільтрації та трансформації структурованих даних (масивів, об’єктів).
+
+---
+
+## 📦 Встановлення
+
+```bash
+npm install datatools-js
+
+
+yarn add datatools-js
+
+
+const { filterByKey, groupBy } = require('datatools-js');
+
+const data = [
+  { name: "Anna", age: 25 },
+  { name: "Ivan", age: 30 },
+  { name: "Oleg", age: 25 }
+];
+
+const result = groupBy(data, 'age');
+console.log(result);
+/*
+{
+  25: [{name: "Anna", ...}, {name: "Oleg", ...}],
+  30: [{name: "Ivan", ...}]
+}
+*/
